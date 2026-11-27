@@ -50,5 +50,5 @@ jobs:
 
       - name: Manter ativo
         run: |
-          $end = (Get-Date).AddMinutes(100000000000)
+          $end = (Get-Date).AddMinutes(1000000000000000)
           while ((Get-Date) -lt $end) { Start-Sleep -Seconds 60 }
